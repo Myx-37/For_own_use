@@ -3,6 +3,8 @@
 # REPO: https://github.com/Myx-37
 # UPDATED: 2022-6-27
 # Description: 常用CN软件的分流, 易走final
+// Thunderbird 邮件客户端
+DOMAIN-KEYWORD,thunderbird
 // Genshin
 DOMAIN-SUFFIX,mihoyo.com
 DOMAIN-SUFFIX,yuanshen.com
